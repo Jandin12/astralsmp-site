@@ -316,7 +316,7 @@
   .steps{
     list-style:none;
     display:grid;
-    grid-template-columns:repeat(3,1fr);
+    grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
     gap:28px;
     counter-reset:step;
     position:relative;
@@ -375,8 +375,8 @@
     flex-shrink:0;
   }
   .btn-icon:hover{
-    background:rgba(88,101,242,0.18);
-    border-color:rgba(88,101,242,0.5);
+    background:rgba(168,85,247,0.18);
+    border-color:rgba(168,85,247,0.5);
     color:#fff;
     transform:translateY(-2px);
   }
@@ -459,6 +459,46 @@
   }
   @media (max-width:600px){
     .discord-widget-frame{width:100%;height:320px;}
+  }
+  .required-badge{
+    display:inline-flex;
+    align-items:center;
+    gap:6px;
+    background:rgba(216,180,254,0.12);
+    border:1px solid rgba(216,180,254,0.4);
+    color:var(--light-purple);
+    font-size:12px;
+    font-weight:700;
+    letter-spacing:0.05em;
+    text-transform:uppercase;
+    padding:6px 14px;
+    border-radius:999px;
+    vertical-align:middle;
+    margin-left:10px;
+  }
+  .social-follow{
+    margin-top:56px;
+    text-align:center;
+  }
+  .social-follow .eyebrow{margin-bottom:10px;}
+  .social-follow-title{
+    font-family:var(--font-head);
+    font-size:clamp(24px,3.2vw,32px);
+    font-weight:800;
+    letter-spacing:-0.01em;
+    margin-bottom:20px;
+  }
+  .social-row{
+    display:flex;
+    gap:14px;
+    justify-content:center;
+    flex-wrap:wrap;
+    margin-bottom:32px;
+  }
+  .social-row .btn svg{width:18px;height:18px;}
+  .tiktok-embed-wrap{
+    display:flex;
+    justify-content:center;
   }
   .info-card{
     background:linear-gradient(160deg, rgba(124,58,237,0.14), rgba(26,16,48,0.5));
@@ -594,6 +634,12 @@
       <a class="btn-icon" href="https://discord.gg/fnxdMgBY2" target="_blank" rel="noopener" aria-label="Join our Discord">
         <svg viewBox="0 0 24 24" fill="currentColor"><path d="M20.317 4.37a19.79 19.79 0 0 0-4.885-1.515.074.074 0 0 0-.079.037c-.21.375-.444.864-.608 1.25a18.27 18.27 0 0 0-5.487 0 12.64 12.64 0 0 0-.617-1.25.077.077 0 0 0-.079-.037A19.736 19.736 0 0 0 3.677 4.37a.07.07 0 0 0-.032.027C.533 9.046-.32 13.58.099 18.057a.082.082 0 0 0 .031.056 19.9 19.9 0 0 0 5.993 3.03.078.078 0 0 0 .084-.028 14.09 14.09 0 0 0 1.226-1.994.076.076 0 0 0-.041-.106 13.107 13.107 0 0 1-1.872-.892.077.077 0 0 1-.008-.128 10.2 10.2 0 0 0 .372-.292.074.074 0 0 1 .077-.01c3.928 1.793 8.18 1.793 12.061 0a.074.074 0 0 1 .078.01c.12.098.246.198.373.292a.077.077 0 0 1-.006.127 12.299 12.299 0 0 1-1.873.892.076.076 0 0 0-.04.107c.36.698.772 1.362 1.225 1.993a.076.076 0 0 0 .084.028 19.839 19.839 0 0 0 6.002-3.03.077.077 0 0 0 .032-.055c.5-5.177-.838-9.674-3.549-13.66a.061.061 0 0 0-.031-.028zM8.02 15.33c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.956-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.956 2.418-2.157 2.418zm7.975 0c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.955-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.946 2.418-2.157 2.418z"/></svg>
       </a>
+      <a class="btn-icon" href="https://www.youtube.com/@astralsmpmc" target="_blank" rel="noopener" aria-label="Subscribe on YouTube">
+        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.016 3.016 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
+      </a>
+      <a class="btn-icon" href="https://www.tiktok.com/@officialastralsmp" target="_blank" rel="noopener" aria-label="Follow on TikTok">
+        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M16.6 5.82s.51.5 0 0A4.278 4.278 0 0 1 15.54 3h-3.09v12.4a2.592 2.592 0 0 1-2.59 2.5c-1.42 0-2.6-1.16-2.6-2.6 0-1.72 1.66-3.01 3.37-2.48V9.66c-3.45-.46-6.47 2.22-6.47 5.64 0 3.33 2.76 5.7 5.69 5.7 3.14 0 5.69-2.55 5.69-5.7V9.01a7.35 7.35 0 0 0 4.31 1.38V7.3s-1.88.09-3.25-1.48z"/></svg>
+      </a>
       <button class="btn btn-primary btn-small" data-copy="play.astralsmp.org">Copy IP</button>
     </div>
   </div>
@@ -648,18 +694,13 @@
         <h3>Seasonal Events</h3>
         <p>Regular community builds, mini-games, and events to keep every season interesting.</p>
       </div>
-      <div class="feature-card">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 2 3 7v6c0 5 4 8.5 9 9 5-.5 9-4 9-9V7l-9-5Z"/></svg>
-        <h3>Griefing Protected</h3>
-        <p>Land claims keep your builds safe, so you can focus on creating, not defending.</p>
-      </div>
     </div>
   </section>
 
   <section id="community">
     <span class="eyebrow">Community</span>
-    <h2>Join the <span class="gradient-text">Discord</span></h2>
-    <p class="section-lead">See who's online and hop into the conversation before you even log in.</p>
+    <h2>Join the <span class="gradient-text">Discord</span> <span class="required-badge">Required to Play</span></h2>
+    <p class="section-lead">You must join our Discord to play on Astral SMP — see who's online and hop into the conversation before you even log in.</p>
     <div class="discord-widget-wrap">
       <iframe class="discord-widget-frame" src="https://discord.com/widget?id=1444132281760612495&theme=dark" allowtransparency="true" title="Astral SMP Discord widget" sandbox="allow-popups allow-popups-to-escape-sandbox allow-same-origin allow-scripts"></iframe>
       <div class="discord-widget-panel">
@@ -674,6 +715,27 @@
         <a class="btn btn-primary" href="https://discord.gg/fnxdMgBY2" target="_blank" rel="noopener">Join</a>
       </div>
     </div>
+    <div class="social-follow">
+      <span class="eyebrow">Stay connected</span>
+      <h3 class="social-follow-title">Follow our <span class="gradient-text">socials</span></h3>
+      <div class="social-row">
+        <a class="btn btn-ghost" href="https://www.youtube.com/@astralsmpmc" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.016 3.016 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
+          YouTube
+        </a>
+        <a class="btn btn-ghost" href="https://www.tiktok.com/@officialastralsmp" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M16.6 5.82s.51.5 0 0A4.278 4.278 0 0 1 15.54 3h-3.09v12.4a2.592 2.592 0 0 1-2.59 2.5c-1.42 0-2.6-1.16-2.6-2.6 0-1.72 1.66-3.01 3.37-2.48V9.66c-3.45-.46-6.47 2.22-6.47 5.64 0 3.33 2.76 5.7 5.69 5.7 3.14 0 5.69-2.55 5.69-5.7V9.01a7.35 7.35 0 0 0 4.31 1.38V7.3s-1.88.09-3.25-1.48z"/></svg>
+          TikTok
+        </a>
+      </div>
+      <div class="tiktok-embed-wrap">
+        <blockquote class="tiktok-embed" cite="https://www.tiktok.com/@officialastralsmp" data-unique-id="officialastralsmp" data-embed-type="creator" style="max-width: 780px; min-width: 288px;">
+          <section>
+            <a target="_blank" href="https://www.tiktok.com/@officialastralsmp?refer=creator_embed">@officialastralsmp</a>
+          </section>
+        </blockquote>
+      </div>
+    </div>
   </section>
 
   <section id="join">
@@ -683,16 +745,21 @@
     <ol class="steps">
       <li>
         <div class="step-num">1</div>
+        <h3>Join the Discord</h3>
+        <p>Required before you can play. Hop into <a href="https://discord.gg/fnxdMgBY2" target="_blank" rel="noopener">discord.gg/fnxdMgBY2</a> first.</p>
+      </li>
+      <li>
+        <div class="step-num">2</div>
         <h3>Pick your platform</h3>
         <p>Astral SMP runs GeyserMC, so both Minecraft: Java Edition and Bedrock Edition (mobile, console, Windows) can join and play together.</p>
       </li>
       <li>
-        <div class="step-num">2</div>
+        <div class="step-num">3</div>
         <h3>Add the server</h3>
         <p>Java: <strong>play.astralsmp.org</strong> (default port 25565). Bedrock: <strong>play.astralsmp.org</strong>, port <strong>19132</strong>.</p>
       </li>
       <li>
-        <div class="step-num">3</div>
+        <div class="step-num">4</div>
         <h3>Register &amp; log in</h3>
         <p>The server is cracked — no premium account needed — and secured with an advanced password plugin. Register a password on your first join, then log in each visit after.</p>
       </li>
@@ -752,6 +819,14 @@
     <a class="footer-discord" href="https://store.astralsmp.org" target="_blank" rel="noopener">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 9l1.5-5h15L21 9"/><path d="M3 9h18v10a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V9Z"/><path d="M9 13a3 3 0 0 0 6 0"/></svg>
       Visit the Store
+    </a>
+    <a class="footer-discord" href="https://www.youtube.com/@astralsmpmc" target="_blank" rel="noopener">
+      <svg viewBox="0 0 24 24" fill="currentColor"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.016 3.016 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
+      YouTube
+    </a>
+    <a class="footer-discord" href="https://www.tiktok.com/@officialastralsmp" target="_blank" rel="noopener">
+      <svg viewBox="0 0 24 24" fill="currentColor"><path d="M16.6 5.82s.51.5 0 0A4.278 4.278 0 0 1 15.54 3h-3.09v12.4a2.592 2.592 0 0 1-2.59 2.5c-1.42 0-2.6-1.16-2.6-2.6 0-1.72 1.66-3.01 3.37-2.48V9.66c-3.45-.46-6.47 2.22-6.47 5.64 0 3.33 2.76 5.7 5.69 5.7 3.14 0 5.69-2.55 5.69-5.7V9.01a7.35 7.35 0 0 0 4.31 1.38V7.3s-1.88.09-3.25-1.48z"/></svg>
+      TikTok
     </a>
   </div>
   <p>&copy; 2026 Astral SMP. Not affiliated with Mojang or Microsoft.</p>
@@ -873,6 +948,8 @@
     btn.addEventListener('click', () => copyValue(btn.dataset.copy || 'play.astralsmp.org'));
   });
 </script>
+
+<script async src="https://www.tiktok.com/embed.js"></script>
 
 </body>
 </html>
