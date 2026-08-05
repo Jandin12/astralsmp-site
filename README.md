@@ -4,7 +4,6 @@ The official landing page for **Astral SMP**, a Minecraft survival server. Singl
 
 **Live site:** https://astralsmp.org
 **Server IP:** `play.astralsmp.org` (Java & Bedrock via GeyserMC, Bedrock port `19132`)
-**Live map:** https://map.astralsmp.org
 
 ## Structure
 
