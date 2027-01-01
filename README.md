@@ -3,7 +3,7 @@
 The official landing page for **Astral SMP**, a Minecraft survival server. Single-page, static site — no build step, no dependencies beyond Google Fonts.
 
 **Live site:** https://astralsmp.org
-**Server IP:** `play.astralsmp.org` (Java & Bedrock via GeyserMC, Bedrock port `19132`)
+**Server IP:** `play.astralsmp.org` (Java Edition, 1.21.11 or newer)
 
 ## Structure
 
@@ -47,8 +47,8 @@ Everything lives in `index.html`:
 - About text and islands: `<section id="about">`
 - Discord panel, widget and social links: `<section id="community">`
 - How to Join steps: `<section id="join">`
-- Server addresses: `<section id="server">`
-- Addresses used by the copy buttons and edition switch: `JAVA` and `BEDROCK` at the top of the `<script>`
+- Server address: `<section id="server">`
+- Address used by the copy buttons: `JAVA` at the top of the `<script>`
 - Colors and fonts: inline styles on each element, plus the `<style>` block for hover, focus and responsive rules
 - Block planet, islands, sky and footer scene: `planetModel`, `isle`, `drawSky` and `drawLand` in the `<script>`
 
